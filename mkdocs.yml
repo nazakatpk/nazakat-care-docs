@@ -1,0 +1,6 @@
+site_name: Nazakat Lingerie Care Guide
+site_description: How to care for bras and nightwear in Pakistan's heat, from Nazakat in Karachi.
+nav:
+  - Summer lingerie care: index.md
+theme:
+  name: readthedocs
