@@ -20,7 +20,7 @@ Cotton and lawn breathe best at night. Loose nighties and light PJ sets keep you
 
 ## Store them dry
 
-Humidity can leave a musty smell. Make sure lingerie is fully dry before you fold it away, and keep a small cloth bag of dried neem leaves or a sachet in the drawer. Fold padded cups into each other so they keep their shape.
+Humidity can leave a musty smell. Make sure lingerie is fully dry before you fold it away, and keep a small cloth bag of dried neem leaves or a sachet in the drawer. Fold padded cups into each other so they keep their shape. For nighties and PJ sets, these tips on [storing nightwear in a humid home](https://nazakatpk.neocities.org/store-nightwear-humid-home) help stop the musty smell.
 
 ## Special care for lace and satin
 
